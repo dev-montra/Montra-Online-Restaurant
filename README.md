@@ -1,4 +1,4 @@
-# Texora Online Restaurant App
+# Montra Online Restaurant App
 
 ## STACK USED
 - ReactJS (Typescript)
@@ -6,5 +6,5 @@
 - TailwindCSS
 - Firebase
 ## Live Demo 
-<a href = "https://texora-online-restaurant-app.vercel.app/" >DEMO HERE!<a/>
+<a href = "https://Montra-online-restaurant-app.vercel.app/" >DEMO HERE!<a/>
 
