@@ -1,16 +1,14 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import Container from "../../Container";
-import { FilterFood } from "../../../utils/filters";
 import Filters from "../../Filters";
 import { Title } from "..";
-import { useStateValue } from "../../../context/StateProvider";
 import { foodItemData } from "../../Container/fooditem";
 import { FoodItem } from "../../../../types";
 
 const Menu = ({title}:{title?:string}) => {
 
-  const [scrollValue, setScrollValue] = useState(0);
+  const [scrollValue] = useState(0);
   const [filter, setFilter] = useState<string>("all");
   const items: FoodItem[] = foodItemData;
 
